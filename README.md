@@ -1,36 +1,316 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛍️ Meesho AI Twin
 
-## Getting Started
+> **AI-Powered Business Intelligence Platform for Meesho Sellers**
 
-First, run the development server:
+Meesho AI Twin is an AI-driven seller assistant that helps Meesho entrepreneurs make smarter business decisions using real-time analytics, AI-powered insights, inventory intelligence, and personalized recommendations. The platform acts as a digital business companion, enabling sellers to understand their store performance, optimize operations, and improve customer engagement.
+
+---
+
+# 🚀 Overview
+
+Managing an online business involves tracking sales, inventory, product performance, customer interactions, and market trends. Many sellers struggle to make informed decisions due to scattered information and limited business insights.
+
+Meesho AI Twin centralizes these operations into a single intelligent dashboard powered by Google Gemini AI and Supabase, helping sellers analyze their business, automate repetitive tasks, and discover growth opportunities.
+
+---
+
+# ✨ Features
+
+### 📊 Seller Dashboard
+- Real-time business overview
+- Sales performance metrics
+- Product insights
+- Store statistics
+- Interactive analytics
+
+### 🤖 AI Seller Assistant
+- AI-powered business recommendations
+- Product optimization suggestions
+- Smart business insights
+- Personalized growth guidance
+
+### 📦 Inventory Monitoring
+- Inventory overview
+- Product status tracking
+- Stock monitoring
+- Inventory health insights
+
+### 📈 Sales Analytics
+- Revenue analysis
+- Product performance
+- Business trends
+- Visual charts and reports
+
+### 📝 AI Product Content
+- AI-generated product descriptions
+- Listing improvement suggestions
+- Better product presentation
+
+### 💬 Customer Support Assistant
+- AI-assisted customer responses
+- Frequently asked question support
+- Faster customer interaction
+
+### 🔒 Secure Authentication
+- User authentication
+- Protected routes
+- Secure session management using Supabase
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+- Next.js 15
+- React 19
+- TypeScript
+- Tailwind CSS
+
+## UI Libraries
+
+- Framer Motion
+- Lucide React
+- Recharts
+
+## Forms & Validation
+
+- React Hook Form
+- Zod
+
+## Backend
+
+- Next.js App Router
+- Server Components
+
+## Database & Authentication
+
+- Supabase
+- Supabase SSR
+
+## Artificial Intelligence
+
+- Google Gemini API
+
+## Utilities
+
+- UUID
+
+---
+
+# 📁 Project Structure
+
+```
+meesho-ai-twin
+│
+├── app/                 # App Router pages
+├── components/          # Reusable UI components
+├── hooks/               # Custom React hooks
+├── lib/                 # Utilities & API clients
+├── public/              # Static assets
+├── supabase/            # Supabase configuration
+├── types/               # TypeScript types
+│
+├── middleware.ts        # Route protection
+├── next.config.ts
+├── tsconfig.json
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── eslint.config.js
+├── .env.example
+├── .env.local
+└── README.md
+```
+
+---
+
+# ⚙️ Installation
+
+## Clone the Repository
+
+```bash
+git clone <your-repository-url>
+cd meesho-ai-twin
+```
+
+---
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## Configure Environment Variables
+
+Create a `.env.local` file.
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+
+GEMINI_API_KEY=
+```
+
+Fill these values using your Supabase project and Google Gemini API credentials.
+
+---
+
+## Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 📦 Build for Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+# 📊 Project Workflow
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+Seller
+      │
+      ▼
+Authentication (Supabase)
+      │
+      ▼
+Dashboard
+      │
+      ├──────────► Sales Analytics
+      │
+      ├──────────► Inventory Monitoring
+      │
+      ├──────────► AI Seller Assistant
+      │
+      ├──────────► Product Insights
+      │
+      └──────────► Business Recommendations
+                     │
+                     ▼
+                Google Gemini AI
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+# 📂 Important Directories
+
+### `/app`
+
+Contains all application pages built using the Next.js App Router.
+
+### `/components`
+
+Reusable UI components used throughout the application.
+
+### `/hooks`
+
+Custom React hooks.
+
+### `/lib`
+
+Shared utility functions, API helpers, and common logic.
+
+### `/supabase`
+
+Supabase client configuration and authentication setup.
+
+### `/types`
+
+Shared TypeScript interfaces and types.
+
+---
+
+# 🔐 Authentication
+
+Authentication is powered by **Supabase Authentication**, providing secure login, session management, and protected application routes.
+
+---
+
+# 🤖 AI Integration
+
+Google Gemini powers the AI features of Meesho AI Twin, enabling:
+
+- Business recommendations
+- Product content generation
+- Business insights
+- Intelligent seller assistance
+
+---
+
+# 📈 Analytics
+
+The dashboard provides:
+
+- Sales Overview
+- Revenue Metrics
+- Product Performance
+- Inventory Insights
+- Business Growth Indicators
+
+---
+
+# 🎯 Future Enhancements
+
+- Advanced sales forecasting
+- Competitor benchmarking
+- Automated marketing campaigns
+- Order management insights
+- Business health score
+- AI-powered demand prediction
+- Notification center
+
+---
+
+# 👥 Target Users
+
+- Meesho Sellers
+- Small Business Owners
+- Home Entrepreneurs
+- Online Store Owners
+- MSMEs
+
+---
+
+# 📄 License
+
+This project is developed for educational and hackathon purposes.
+
+---
+
+# 🙌 Acknowledgements
+
+Built using:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- Google Gemini
+- Recharts
+- Framer Motion
+
+---
+
+## 🚀 Tagline
+
+**Empowering Every Meesho Seller with an Intelligent AI Business Companion.**
